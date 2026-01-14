@@ -1,0 +1,43 @@
+body {
+    width: 480px;
+    margin: auto;
+    position: relative;
+    background-color: #181818;
+    color: #EEE;
+    font-size: 20px;
+    line-height: 22px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+h1 {
+    color: #EEE;
+}
+
+a:link,
+a:visited {
+    color: #EEE;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-color: blue;
+    text-underline-offset: 2px;
+}
+
+a:hover,
+a:active {
+    color: #EEE;
+    text-decoration-color: #EEE;
+    transition: 0.4s;
+}
+
+.profilepic {
+    height: 100px;
+    width: auto;
+    position: absolute;
+    left: -140px;
+}
+
+.copyright {
+    margin-top: 10px;
+    font-size: 10px;
+}
